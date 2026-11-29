@@ -1,0 +1,30 @@
+name: 反馈
+about: 看板反馈 / 数据纠错 / 下期希望看到什么
+title: "[反馈] "
+labels: ["feedback"]
+body:
+  - type: input
+    id: role
+    attributes:
+      label: 你是谁
+      description: 个人开发者 / 早期团队 / 投资人 / 其他（一句话即可）
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 你看到的页面
+      description: 默认是看板首页，也可以写具体那一块
+      value: https://4m8gdy20z4p7v.doubao.link/app/app_17jtsf1qf5c
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 建议或问题
+      description: 哪里不准、哪里看不懂、哪里希望你改
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: 下期希望看到什么
+      description: 例如某赛道项目对比、融资信息、细分方向拆分
