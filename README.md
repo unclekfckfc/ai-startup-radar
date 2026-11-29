@@ -4,7 +4,9 @@
 
 - **期刊（落地页）**：https://unclekfckfc.github.io/radar/
 - **RSS**：https://unclekfckfc.github.io/radar/feed.xml
+- **判据台账**：https://unclekfckfc.github.io/radar/ledger/20261129.json
 - **实时看板**：https://4m8gdy20z4p7v.doubao.link/app/app_17jtsf1qf5c
+- **订阅**（邮件未开通，先只收邮箱）：https://my.feishu.cn/share/base/shrcnumxLyqu5O8iHOr5kgeHh5d
 
 ## 第 20261129 期：这一期我赌上
 
@@ -19,10 +21,20 @@
 
 全文：https://unclekfckfc.github.io/radar/20261129.html
 
+## 怎么自己验这一期（不必信这一页）
+
+判据台账是一台机器能复算的 JSON：公式、基线星数、到期日、每条 `check` 字符串，以及整份判断的 `judgments_sha256`。
+
+- 台账：https://unclekfckfc.github.io/radar/ledger/20261129.json
+- `judgments_sha256` = `82d2bc35daa42f6080e1811a7863ed3c12cc869d96832828be1b49bf5a272b4b`
+- 复核：把 `judgments` 按 key 排序做 sha256，应等于该值；改一个星数就对不上。
+- 到期：**2026-12-06** 窗口打开，实际由 **2026-12-07** 10:20 那次运行判定（首期基线 11-29，按要求满 7 天才能算「7 天累计」）。
+
 ## 这个仓库是什么
 
 - 看板的公开镜像与反馈入口。仓库本身不跑代码，只承载快照摘要、期刊链接和讨论。
 - 数据每 **周一、周四 10:20（UTC+8）** 自动刷新并发布；期刊每周四出刊。
+- 加更与判断解耦：周一双跑那次只刷新数据、不判判断、不登记新判断（未满 7 天），该期标「加更」。
 - 反馈一律走 issue，不设群、不设表单以外的私信。
 
 ## 数据口径
@@ -44,7 +56,7 @@
 ## 怎么用
 
 1. 想知道「这一期赌了什么」→ 读落地页，只看四条判断，30 秒。
-2. 想核实我对不对 → 打开看板看星数与排名，或等下期回查（错了会记落空，不删）。
+2. 想核实我对不对 → 拿台账里的 `check` 和公开星数自己算，不用读我的脚本。
 3. 想判断某个方向热不热 → 看同一 topic 下进榜项目数量与 stars 分布，不看单条。
 4. 想反馈 → 在本仓库开 issue：你是谁 / 看到哪一屏 / 建议或问题 / 下期想看到什么。
 
