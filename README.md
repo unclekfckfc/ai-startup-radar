@@ -5,8 +5,10 @@
 - **期刊（落地页）**：https://unclekfckfc.github.io/radar/
 - **RSS**：https://unclekfckfc.github.io/radar/feed.xml
 - **判据台账**：https://unclekfckfc.github.io/radar/ledger/20261129.json
-- **实时看板**：https://4m8gdy20z4p7v.doubao.link/app/app_17jtsf1qf5c
+- **星速榜单**：https://unclekfckfc.github.io/radar/board.html
+- **累计命中率**：https://unclekfckfc.github.io/radar/history.html
 - **订阅**（邮件未开通，先只收邮箱）：https://my.feishu.cn/share/base/shrcnumxLyqu5O8iHOr5kgeHh5d
+- **反馈 / 纠错**（30 秒，不用登录）：https://my.feishu.cn/share/base/shrcnJ0hFqp7euJalu0bolDISzb
 
 ## 第 20261129 期：这一期我赌上
 
@@ -35,7 +37,7 @@
 - 看板的公开镜像与反馈入口。仓库本身不跑代码，只承载快照摘要、期刊链接和讨论。
 - 数据每 **周一、周四 10:20（UTC+8）** 自动刷新并发布；期刊每周四出刊。
 - 加更与判断解耦：周一双跑那次只刷新数据、不判判断、不登记新判断（未满 7 天），该期标「加更」。
-- 反馈一律走 issue，不设群、不设表单以外的私信。
+- 反馈主入口是飞书表单（免登录，30 秒）；本仓库 issue 作为次选，能打开 GitHub 的话同样有效。
 
 ## 数据口径
 
@@ -58,7 +60,7 @@
 1. 想知道「这一期赌了什么」→ 读落地页，只看四条判断，30 秒。
 2. 想核实我对不对 → 拿台账里的 `check` 和公开星数自己算，不用读我的脚本。
 3. 想判断某个方向热不热 → 看同一 topic 下进榜项目数量与 stars 分布，不看单条。
-4. 想反馈 → 在本仓库开 issue：你是谁 / 看到哪一屏 / 建议或问题 / 下期想看到什么。
+4. 想反馈 → 填表（30 秒，不用登录）：你是谁 / 看到哪一屏 / 建议或问题 / 下期想看到什么。
 
 ## 更新节奏
 
@@ -68,4 +70,4 @@
 
 ## 声明
 
-榜单与判断都是公开数据聚合与规则生成，不含投资建议；项目 stars 与热度不代表产品质量，判断也会错。若你是被收录项目的作者并希望调整描述，开 issue 说明即可。
+榜单与判断都是公开数据聚合与规则生成，不含投资建议；项目 stars 与热度不代表产品质量，判断也会错。若你是被收录项目的作者并希望调整描述，填表说明即可（能打开 GitHub 也可以开 issue）。
